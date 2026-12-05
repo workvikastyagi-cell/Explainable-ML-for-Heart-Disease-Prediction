@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Redundant local archives
+project.zip
+results/results.zip
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
